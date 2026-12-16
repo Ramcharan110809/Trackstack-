@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TrackStack</string>
+    <string name="tagline">Smart Student Expense Tracker</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_more">Explore</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="supabase_not_configured_title">Supabase Setup Required</string>
+    <string name="supabase_not_configured_body">Configure SUPABASE_URL and SUPABASE_ANON_KEY in the AI Studio Secrets panel, and run supabase/migrations/001_trackstack_schema.sql in your Supabase SQL Editor.</string>
+</resources>
